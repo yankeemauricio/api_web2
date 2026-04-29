@@ -1,5 +1,4 @@
 import { body, validationResult } from "express-validator";
-import verificarErros from "../middlewares/validatorMiddleware.js";
 
 export const validarPet = [
   body("nome")
@@ -22,6 +21,4 @@ export const validarPet = [
   body("raca")
     .isLength({ max: 20 })
     .withMessage("A raça deve ter no máximo 20 caracteres"),
-
-  verificarErros,
 ];

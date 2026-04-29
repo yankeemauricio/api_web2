@@ -1,61 +1,74 @@
-import { pets } from "../data/petData.js";
+import {
+  listarPetsService,
+  obterPetService,
+  createPetService,
+  atualizarPetService,
+  atualizarParcialPetService,
+  deletarPetService,
+} from "../services/petService.js";
 
-export const listarPets = (req, res) => {
-  res.status(200).json(pets);
-};
-
-export const obterPet = (req, res) => {
-  const { id } = req.params;
-  const pet = pets.find((p) => p.id === Number(id));
-
-  if (!pet) {
-    return res.status(404).json({ message: "Pet não encontrado" });
+export const listarPets = async (req, res, next) => {
+  try {
+    const pets = await listarPetsService();
+    res.status(200).json(pets);
+  } catch (error) {
+    next(error);
   }
-
-  res.status(200).json(pet);
 };
 
-export const criarPet = (req, res) => {
-  const { nome, especie, raca, idade } = req.body;
-  const novoPet = { id: pets.length + 1, nome, especie, raca, idade };
-  pets.push(novoPet);
-  res.status(201).json(novoPet);
-};
+export const obterPet = async (req, res, next) => {
+  try {
+    const id = req.body.id;
+    const pet = await obterPetService(id);
 
-export const atualizarPet = (req, res) => {
-  const { id } = req.params;
-  const index = pets.findIndex((p) => p.id === Number(id));
+    if (!pet) {
+      return res.status(404).json({ message: "Pet não encontrado" });
+    }
 
-  if (index === -1) {
-    return res.status(404).json({ message: "Pet não encontrado" });
+    res.status(200).json(pet);
+  } catch (error) {
+    next(error);
   }
-
-  pets[index] = { id: Number(id), ...req.body };
-  res.status(200).json(pets[index]);
 };
 
-export const atualizarParcialPet = (req, res) => {
-  const { id } = req.params;
-  const pet = pets.find((p) => p.id === Number(id));
-
-  if (!pet) {
-    return res.status(404).json({ message: "Pet não encontrado" });
+export const criarPet = async (req, res, next) => {
+  try {
+    const createPetData = req.body;
+    const novoPet = await createPetService(createPetData);
+    res.status(201).json(novoPet);
+  } catch (error) {
+    next(error);
   }
-  if (req.body.nome) pet.nome = req.body.nome;
-  if (req.body.especie) pet.especie = req.body.especie;
-  if (req.body.raca) pet.raca = req.body.raca;
-  if (req.body.idade) pet.idade = req.body.idade;
-  res.status(200).json(pet);
 };
 
-export const deletarPet = (req, res) => {
-  const { id } = req.params;
-  const index = pets.findIndex((p) => p.id === Number(id));
-
-  if (index === -1) {
-    return res.status(404).json({ mensagem: "Pet não encontrado" });
+export const atualizarPet = async (req, res, next) => {
+  try {
+    const id = req.params.id;
+    const updateData = req.body;
+    const petAtualizado = await atualizarPetService(id, updateData);
+    res.status(200).json(petAtualizado);
+  } catch (error) {
+    next(error);
   }
+};
 
-  pets.splice(index, 1);
-  res.status(200).json({ mensagem: "Pet deletado com sucesso" });
+export const atualizarParcialPet = async (req, res, next) => {
+  try {
+    const id = req.params.id;
+    const updateData = req.body;
+    const petAtualizado = await atualizarParcialPetService(id, updateData);
+    res.status(200).json(petAtualizado);
+  } catch (error) {
+    next(error);
+  }
+};
+
+export const deletarPet = async (req, res, next) => {
+  try {
+    const id = req.params.id;
+    const pet = await deletarPetService(id);
+    res.status(200).json({ message: "Pet deletado com sucesso!" });
+  } catch (error) {
+    next(error);
+  }
 };

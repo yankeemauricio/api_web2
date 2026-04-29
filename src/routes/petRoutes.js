@@ -8,14 +8,15 @@ import {
   deletarPet,
 } from "../controllers/petController.js";
 import { validarPet } from "../validators/petValidator.js";
+import verificarErros from "../middlewares/validatorMiddleware.js";
 
 const router = Router();
 
 router.get("/", listarPets);
-router.get("/pet/:id", obterPet);
-router.post("/pet", validarPet, criarPet);
-router.put("/pet/:id", validarPet, atualizarPet);
-router.patch("/pet/:id", atualizarParcialPet);
-router.delete("/pet/:id", deletarPet);
+router.get("/:id", obterPet);
+router.post("/", validarPet, verificarErros, criarPet);
+router.put("/:id", validarPet, verificarErros, atualizarPet);
+router.patch("/:id", atualizarParcialPet);
+router.delete("/:id", deletarPet);
 
 export default router;
