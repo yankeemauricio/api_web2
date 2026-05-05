@@ -1,9 +1,8 @@
 export const userListaResponseDTO = (users) => {
-  const usersDTO = users.map(
-    (user) =>
-      ({ id, ...dadosUser }) =>
-        dadosUser,
-  );
+  const usersDTO = users.map((user) => {
+    const { id, ...dadosUser } = user;
+    return dadosUser;
+  });
   return usersDTO;
 };
 

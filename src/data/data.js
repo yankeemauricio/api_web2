@@ -5,7 +5,7 @@ const defaultData = {
   pets: [],
   users: [],
 };
-const adapter = new JSONFile("../db.json");
+const adapter = new JSONFile("./src/data/db.json");
 const db = new Low(adapter, defaultData);
 
 await db.read();

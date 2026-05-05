@@ -1,0 +1,71 @@
+doctype html
+html(lang="pt-BR")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet", href="/css/style.css")
+    link(rel="stylesheet", href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap")
+  body
+    header
+      h1 🐾 PetShop Mundo Animal
+      p Confira nossos amigos cadastrados!
+      //- Novo botão para acessar usuários
+      a.nav-button(href="/users-view") Ver Lista de Usuários 👤
+
+  section.form-container
+    h2 ➕ Cadastrar Novo Pet
+    form(action="/api/pets" method="POST" class="styled-form")
+      div.form-group
+        label(for="nome") Nome do Pet:
+        input(type="text" name="nome" placeholder="Ex: Rex" required)
+      
+      div.form-group
+        label(for="especie") Espécie:
+        select(name="especie" required)
+          option(value="Cão") Cão
+          option(value="Gato") Gato
+          option(value="Passáro") Passáro
+      
+      div.form-group
+        label(for="raca") Raça:
+        input(type="text" name="raca" placeholder="Ex: Labrador")
+      
+      div.form-group
+        label(for="idade") Idade:
+        input(type="number" name="idade" min="0" required)
+      
+      button(type="submit" class="submit-button") Salvar Pet 🐾
+
+    main.container
+      if pets.length > 0
+        div.pet-grid
+          each pet in pets
+            //- Adiciona uma classe dinâmica baseada na espécie para cores diferentes
+            div(class=`pet-card card-${pet.especie.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, "")}`)
+              div.card-icon
+                if pet.especie === 'Cão'
+                  span 🐶
+                else if pet.especie === 'Gato'
+                  span 🐱
+                else if pet.especie === 'Passáro'
+                  span 🦜
+                else
+                  span 🐾
+
+              h3= pet.nome
+              
+              div.info-group
+                p 
+                  strong Espécie: 
+                  span.badge= pet.especie
+                if pet.raca
+                  p 
+                    strong Raça: 
+                    span= pet.raca
+                p
+                  strong Idade: 
+                  span= `${pet.idade} anos`
+      else
+        div.empty-state
+          p 😴 Nenhum pet cadastrado no momento.

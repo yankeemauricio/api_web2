@@ -18,7 +18,7 @@ export const listarPets = async (req, res, next) => {
 
 export const obterPet = async (req, res, next) => {
   try {
-    const id = req.body.id;
+    const id = Number(req.params.id);
     const pet = await obterPetService(id);
 
     if (!pet) {

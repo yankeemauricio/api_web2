@@ -1,0 +1,55 @@
+doctype html
+html(lang="pt-BR")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet", href="/css/style-users.css")
+    link(rel="stylesheet", href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap")
+  body
+    header
+        h1 👥 Gestão de Usuários
+        p Gerencie os perfis cadastrados no sistema
+        //- Novo botão para acessar pets
+        a.nav-button(href="/pets-view") Ver Lista de Pets 🐾
+
+    section.form-container
+        h2 ➕ Novo Usuário
+        form(action="/api/users" method="POST" class="styled-form")
+            div.form-group
+                label(for="nome") Nome Completo:
+                input(type="text" name="nome" placeholder="Seu nome" required)
+                
+            div.form-group
+                label(for="email") E-mail:
+                input(type="email" name="email" placeholder="email@exemplo.com" required)
+                
+            div.form-group
+                label(for="idade") Idade:
+                input(type="number" name="idade" min="18" required)
+                
+            button(type="submit" class="submit-button") Cadastrar Usuário 👤
+
+    main.container
+      if users.length > 0
+        div.user-grid
+          each user in users
+            div.user-card
+              div.user-avatar
+                //- Gera uma inicial baseada no nome
+                span= user.nome.charAt(0).toUpperCase()
+              
+              div.user-info
+                h3= user.nome
+                p.user-email
+                  strong Email: 
+                  span= user.email
+                p.user-age
+                  strong Idade: 
+                  span= `${user.idade} anos`
+                
+                //- div.user-actions
+                //-   span.id-badge= `ID: #${user.id}`
+      else
+        div.empty-state
+          p 👤 Nenhum usuário encontrado no banco de dados.

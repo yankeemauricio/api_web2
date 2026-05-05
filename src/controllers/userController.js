@@ -18,7 +18,7 @@ export const listarUsers = async (req, res, next) => {
 
 export const obterUser = async (req, res, next) => {
   try {
-    const id = req.body.id;
+    const id = Number(req.params.id);
     const user = await obterUserService(id);
 
     if (!user) {

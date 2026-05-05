@@ -1,9 +1,8 @@
 export const petListaResponseDTO = (pets) => {
-  const petsDTO = pets.map(
-    (pet) =>
-      ({ id, ...dadosPet }) =>
-        dadosPet,
-  );
+  const petsDTO = pets.map((pet) => {
+    const { id, ...dadosPet } = pet;
+    return dadosPet;
+  });
   return petsDTO;
 };
 

@@ -2,12 +2,14 @@ import db from "../data/data.js";
 
 export const listarUsersRepository = async () => {
   db.read();
-  return db.data.users;
+  const users = db.data.users;
+  return users;
 };
 
 export const obterUserRepository = async (id) => {
   db.read();
-  return db.data.users.find((user) => user.id === id);
+  const users = db.data.users;
+  return users.find((user) => user.id === id);
 };
 
 export const createUserRepository = async (userData) => {

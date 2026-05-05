@@ -2,12 +2,14 @@ import db from "../data/data.js";
 
 export const listarPetsRepository = async () => {
   db.read();
-  return db.data.pets;
+  const pets = db.data.pets;
+  return pets;
 };
 
 export const obterPetRepository = async (id) => {
   db.read();
-  return db.data.pets.find((pet) => pet.id === id);
+  const pets = db.data.pets;
+  return pets.find((pet) => pet.id === id);
 };
 
 export const createPetRepository = async (petData) => {
@@ -20,31 +22,34 @@ export const createPetRepository = async (petData) => {
 
 export const atualizarPetRepository = async (id, updateData) => {
   db.read();
-  const index = db.data.pets.findIndex((pet) => pet.id === id);
+  const pets = db.data.pets;
+  const index = pets.findIndex((pet) => pet.id === id);
   if (index !== -1) {
-    db.data.pets[index] = { ...db.data.pets[index], ...updateData };
+    pets[index] = { ...pets[index], ...updateData };
     db.write();
-    return db.data.pets[index];
+    return pets[index];
   }
   return new Error("Pet não encontrado para atualização :(");
 };
 
 export const atualizarParcialPetRepository = async (id, updateData) => {
   db.read();
-  const index = db.data.pets.findIndex((pet) => pet.id === id);
+  const pets = db.data.pets;
+  const index = pets.findIndex((pet) => pet.id === id);
   if (index !== -1) {
-    db.data.pets[index] = { ...db.data.pets[index], ...updateData };
+    pets[index] = { ...pets[index], ...updateData };
     db.write();
-    return db.data.pets[index];
+    return pets[index];
   }
   return new Error("Pet não encontrado para atualização parcial :(");
 };
 
 export const deletarPetRepository = async (id) => {
   db.read();
-  const index = db.data.pets.findIndex((pet) => pet.id === id);
+  const pets = db.data.pets;
+  const index = pets.findIndex((pet) => pet.id === id);
   if (index !== -1) {
-    db.data.pets.splice(index, 1);
+    pets.splice(index, 1);
     db.write();
     return true;
   }

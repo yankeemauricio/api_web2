@@ -1,0 +1,272 @@
+{
+  "pets": [
+    {
+      "nome": "Rex",
+      "especie": "Cão",
+      "raca": "Labrador",
+      "idade": 3,
+      "id": 1
+    },
+    {
+      "nome": "Luna",
+      "especie": "Gato",
+      "raca": "Siamês",
+      "idade": 2,
+      "id": 2
+    },
+    {
+      "nome": "Thor",
+      "especie": "Cão",
+      "raca": "Golden",
+      "idade": 5,
+      "id": 3
+    },
+    {
+      "nome": "Pérola",
+      "especie": "Passáro",
+      "raca": "Calopsita",
+      "idade": 1,
+      "id": 4
+    },
+    {
+      "nome": "Simba",
+      "especie": "Gato",
+      "raca": "Persa",
+      "idade": 4,
+      "id": 5
+    },
+    {
+      "nome": "Mel",
+      "especie": "Cão",
+      "raca": "Poodle",
+      "idade": 2,
+      "id": 6
+    },
+    {
+      "nome": "Bidu",
+      "especie": "Cão",
+      "raca": "Schnauzer",
+      "idade": 8,
+      "id": 7
+    },
+    {
+      "nome": "Jade",
+      "especie": "Gato",
+      "raca": "Bengal",
+      "idade": 3,
+      "id": 8
+    },
+    {
+      "nome": "Zeca",
+      "especie": "Cão",
+      "raca": "Shih Tzu",
+      "idade": 4,
+      "id": 9
+    },
+    {
+      "nome": "Azulão",
+      "especie": "Passáro",
+      "raca": "Canário",
+      "idade": 2,
+      "id": 10
+    },
+    {
+      "nome": "Maya",
+      "especie": "Cão",
+      "raca": "Border Collie",
+      "idade": 2,
+      "id": 11
+    },
+    {
+      "nome": "Mingau",
+      "especie": "Gato",
+      "raca": "Angorá",
+      "idade": 6,
+      "id": 12
+    },
+    {
+      "nome": "Apollo",
+      "especie": "Cão",
+      "raca": "Husky",
+      "idade": 3,
+      "id": 13
+    },
+    {
+      "nome": "Amora",
+      "especie": "Gato",
+      "raca": "SRD",
+      "idade": 5,
+      "id": 14
+    },
+    {
+      "nome": "Tico",
+      "especie": "Passáro",
+      "raca": "Papagaio",
+      "idade": 10,
+      "id": 15
+    },
+    {
+      "nome": "Cookie",
+      "especie": "Cão",
+      "raca": "Dachshund",
+      "idade": 4,
+      "id": 16
+    },
+    {
+      "nome": "Freud",
+      "especie": "Gato",
+      "raca": "Maine Coon",
+      "idade": 7,
+      "id": 17
+    },
+    {
+      "nome": "Pipoca",
+      "especie": "Cão",
+      "raca": "Chihuahua",
+      "idade": 2,
+      "id": 18
+    },
+    {
+      "nome": "Sky",
+      "especie": "Passáro",
+      "raca": "Periquito",
+      "idade": 1,
+      "id": 19
+    },
+    {
+      "nome": "Bella",
+      "especie": "Cão",
+      "raca": "Beagle",
+      "idade": 2,
+      "id": 20
+    }
+  ],
+  "users": [
+    {
+      "nome": "Emanuel Luiz",
+      "email": "emanuel.luiz@email.com",
+      "idade": 23,
+      "id": 1
+    },
+    {
+      "nome": "Otávio Matias",
+      "email": "matiasdeorleans@email.com",
+      "idade": 38,
+      "id": 2
+    },
+    {
+      "nome": "Ana Beatriz",
+      "email": "ana.bia@email.com",
+      "idade": 25,
+      "id": 3
+    },
+    {
+      "nome": "Ricardo Silva",
+      "email": "ricardo.s@email.com",
+      "idade": 30,
+      "id": 4
+    },
+    {
+      "nome": "Marina Oliveira",
+      "email": "mari.oli@email.com",
+      "idade": 22,
+      "id": 5
+    },
+    {
+      "nome": "Carlos Guto",
+      "email": "carlos.guto@email.com",
+      "idade": 45,
+      "id": 6
+    },
+    {
+      "nome": "Fernanda Lima",
+      "email": "fer.lima@email.com",
+      "idade": 28,
+      "id": 7
+    },
+    {
+      "nome": "João Pedro",
+      "email": "jp.pedro@email.com",
+      "idade": 19,
+      "id": 8
+    },
+    {
+      "nome": "Juliana Costa",
+      "email": "juli.costa@email.com",
+      "idade": 34,
+      "id": 9
+    },
+    {
+      "nome": "Lucas Ferreira",
+      "email": "lucas.f@email.com",
+      "idade": 27,
+      "id": 10
+    },
+    {
+      "nome": "Beatriz Santos",
+      "email": "bia.santos@email.com",
+      "idade": 31,
+      "id": 11
+    },
+    {
+      "nome": "Gabriel Almeida",
+      "email": "gabs.al@email.com",
+      "idade": 26,
+      "id": 12
+    },
+    {
+      "nome": "Larissa Gomes",
+      "email": "lari.gomes@email.com",
+      "idade": 24,
+      "id": 13
+    },
+    {
+      "nome": "Bruno Henrique",
+      "email": "bruno.h@email.com",
+      "idade": 29,
+      "id": 14
+    },
+    {
+      "nome": "Camila Rocha",
+      "email": "mila.rocha@email.com",
+      "idade": 33,
+      "id": 15
+    },
+    {
+      "nome": "Felipe Mendes",
+      "email": "felipe.m@email.com",
+      "idade": 40,
+      "id": 16
+    },
+    {
+      "nome": "Patrícia Souza",
+      "email": "paty.souza@email.com",
+      "idade": 36,
+      "id": 17
+    },
+    {
+      "nome": "Thiago Martins",
+      "email": "thiago.m@email.com",
+      "idade": 21,
+      "id": 18
+    },
+    {
+      "nome": "Vanessa Dias",
+      "email": "van.dias@email.com",
+      "idade": 27,
+      "id": 19
+    },
+    {
+      "nome": "Igor Cavalcanti",
+      "email": "igor.c@email.com",
+      "idade": 32,
+      "id": 20
+    },
+    {
+      "nome": "Yankee Maurício",
+      "email": "yankinho@email.com",
+      "idade": 23,
+      "id": 21
+    }
+  ]
+}
