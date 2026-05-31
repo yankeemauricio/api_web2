@@ -4,6 +4,7 @@ import swaggerSpec from "./swagger.js";
 import petRoutes from "./routes/petRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
 import webRoutes from "./routes/webRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
 import meuLogMiddleware from "./middlewares/logMiddleware.js";
 import { globalErrorHandler } from "./middlewares/errorMiddleware.js";
 import path from "path";
@@ -24,7 +25,8 @@ app.set("views", path.join(__dirname, "views"));
 
 app.use("/api/pets", petRoutes);
 app.use("/api/users", userRoutes);
-app.use("/", webRoutes);
+app.use("/view", webRoutes);
+app.use("/login", authRoutes);
 app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.use(globalErrorHandler);

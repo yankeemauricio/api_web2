@@ -3,7 +3,7 @@ import { listapetsPage, listaUsersPage } from "../controllers/webController.js";
 
 const router = express.Router();
 
-router.get("/pets-view", listapetsPage);
-router.get("/users-view", listaUsersPage);
+router.get("/pets", listapetsPage);
+router.get("/users", listaUsersPage);
 
 export default router;

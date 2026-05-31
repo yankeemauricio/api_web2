@@ -13,4 +13,12 @@ export const validarUser = [
   body("idade")
     .isInt({ min: 0 })
     .withMessage("A idade deve ser um número positivo"),
+
+  body("login").notEmpty().withMessage("O login é obrigatório"),
+
+  body("senha")
+    .notEmpty()
+    .withMessage("A senha é obrigatória")
+    .isLength({ min: 6 })
+    .withMessage("A senha deve ter pelo menos 6 caracteres"),
 ];

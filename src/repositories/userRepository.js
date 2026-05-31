@@ -1,4 +1,5 @@
 import db from "../data/data.js";
+import bcrypt from "bcrypt";
 
 export const listarUsersRepository = async () => {
   db.read();
@@ -12,9 +13,19 @@ export const obterUserRepository = async (id) => {
   return users.find((user) => user.id === id);
 };
 
+export const obterUserByLoginRepository = async (login) => {
+  db.read();
+  const users = db.data.users;
+  return users.find((user) => user.login === login);
+};
+
 export const createUserRepository = async (userData) => {
   db.read();
-  const novoUser = { ...userData, id: db.data.users.length + 1 };
+  const novoUser = {
+    ...userData,
+    id: db.data.users.length + 1,
+    senha: await bcrypt.hash(userData.senha, 10),
+  };
   db.data.users.push(novoUser);
   db.write();
   return novoUser;

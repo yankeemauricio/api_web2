@@ -146,127 +146,199 @@
       "nome": "Emanuel Luiz",
       "email": "emanuel.luiz@email.com",
       "idade": 23,
-      "id": 1
+      "id": 1,
+      "login": "emanuel.1",
+      "senha": "$2b$10$QDkDskM2a6SttM0Dy4pT.emYY4K3RT6QyVIRhvr8hkAzh3od9buRK",
+      "role": "admin"
     },
     {
       "nome": "Otávio Matias",
       "email": "matiasdeorleans@email.com",
       "idade": 38,
-      "id": 2
+      "id": 2,
+      "login": "otavio.2",
+      "senha": "$2b$10$Nx0a1nAUNsaAi/nxCsW2xuA.MhoPxPg6jptieaiusJyvQz1HhH/06",
+      "role": "default"
     },
     {
       "nome": "Ana Beatriz",
       "email": "ana.bia@email.com",
       "idade": 25,
-      "id": 3
+      "id": 3,
+      "login": "ana.3",
+      "senha": "$2b$10$HVxCokHT32rgH0zCcoY/IOgfDp6lffo/GzxNmol7AuwQTm5fVTn3q",
+      "role": "admin"
     },
     {
       "nome": "Ricardo Silva",
       "email": "ricardo.s@email.com",
       "idade": 30,
-      "id": 4
+      "id": 4,
+      "login": "ricardo.4",
+      "senha": "$2b$10$ejItM1sdAavSrI/0yPdB5eWEzOH78XHk/mJ3MkaDP5OQn/KBMDi8i",
+      "role": "default"
     },
     {
       "nome": "Marina Oliveira",
       "email": "mari.oli@email.com",
       "idade": 22,
-      "id": 5
+      "id": 5,
+      "login": "marina.5",
+      "senha": "$2b$10$fhHTSUuCVWLX8cBtXXTWtu1mDH7yY6Oow5T2RyZfDSMpOkWzSLGN6",
+      "role": "default"
     },
     {
       "nome": "Carlos Guto",
       "email": "carlos.guto@email.com",
       "idade": 45,
-      "id": 6
+      "id": 6,
+      "login": "carlos.6",
+      "senha": "$2b$10$4EZkdbUUw4g1CH0Mzf1jKelqFQCRMDL1l2d2dPfYZpmAZFL6FVQnu",
+      "role": "admin"
     },
     {
       "nome": "Fernanda Lima",
       "email": "fer.lima@email.com",
       "idade": 28,
-      "id": 7
+      "id": 7,
+      "login": "fernanda.7",
+      "senha": "$2b$10$1MZqnD7ZKqJboIfldNejz.FM9LO6i/3Actx14.9IpUHIdHKBdllpO",
+      "role": "default"
     },
     {
       "nome": "João Pedro",
       "email": "jp.pedro@email.com",
       "idade": 19,
-      "id": 8
+      "id": 8,
+      "login": "joao.8",
+      "senha": "$2b$10$VY8fqsDENl.01yA.emRk5.BexGyqwtRX7ULHzaOdNbAi3uWElYy5K",
+      "role": "default"
     },
     {
       "nome": "Juliana Costa",
       "email": "juli.costa@email.com",
       "idade": 34,
-      "id": 9
+      "id": 9,
+      "login": "juliana.9",
+      "senha": "$2b$10$Mde5qfDwYdxwniRJqZ0COOKlwVhNBBufiq.W.z0WcqqISYjb8yO9q",
+      "role": "default"
     },
     {
       "nome": "Lucas Ferreira",
       "email": "lucas.f@email.com",
       "idade": 27,
-      "id": 10
+      "id": 10,
+      "login": "lucas.10",
+      "senha": "$2b$10$IQqlX8KxJJPRmUnMMWrnfuJs.eOpw7lckPj/03HBPsVUkBwfIfsgO",
+      "role": "default"
     },
     {
       "nome": "Beatriz Santos",
       "email": "bia.santos@email.com",
       "idade": 31,
-      "id": 11
+      "id": 11,
+      "login": "beatriz.11",
+      "senha": "$2b$10$pRaE36ktPFEemxD06agRx.NkvmOUqHLbjwPf.ro0nikReuuar7KpC",
+      "role": "default"
     },
     {
       "nome": "Gabriel Almeida",
       "email": "gabs.al@email.com",
       "idade": 26,
-      "id": 12
+      "id": 12,
+      "login": "gabriel.12",
+      "senha": "$2b$10$SXFAEL49/sSjjoWbvYAcZuxoluqlRF186LI8SZBg7tPSHhBtPFp7a",
+      "role": "default"
     },
     {
       "nome": "Larissa Gomes",
       "email": "lari.gomes@email.com",
       "idade": 24,
-      "id": 13
+      "id": 13,
+      "login": "larissa.13",
+      "senha": "$2b$10$VYRfNU4Bq3FcZMYxNlptGOxep8tio.m9BD8o.58jD0FzGeQqP.xdu",
+      "role": "default"
     },
     {
       "nome": "Bruno Henrique",
       "email": "bruno.h@email.com",
       "idade": 29,
-      "id": 14
+      "id": 14,
+      "login": "bruno.14",
+      "senha": "$2b$10$zgxGmAQoqSlOT2z2fiYaYeGj7yab7.yUGR0mGbFXnBM.pI4Xw1mpy",
+      "role": "default"
     },
     {
       "nome": "Camila Rocha",
       "email": "mila.rocha@email.com",
       "idade": 33,
-      "id": 15
+      "id": 15,
+      "login": "camila.15",
+      "senha": "$2b$10$vfrOKxj6KOHai.hMDmpHfeJUOXJPQhRINDUSbx1NDYNl5k1TD0XNG",
+      "role": "default"
     },
     {
       "nome": "Felipe Mendes",
       "email": "felipe.m@email.com",
       "idade": 40,
-      "id": 16
+      "id": 16,
+      "login": "felipe.16",
+      "senha": "$2b$10$xnlLi7FJ4Bq1F/vBUnLcW.y3QodJhlmrmkYNAuUU6.9oB0./RAoB6",
+      "role": "admin"
     },
     {
       "nome": "Patrícia Souza",
       "email": "paty.souza@email.com",
       "idade": 36,
-      "id": 17
+      "id": 17,
+      "login": "patricia.17",
+      "senha": "$2b$10$kC2x9FmUVm9kNvlPr5xR8O2Y.PzUREJaSbjHhdNlB1E4PtaznjMxO",
+      "role": "default"
     },
     {
       "nome": "Thiago Martins",
       "email": "thiago.m@email.com",
       "idade": 21,
-      "id": 18
+      "id": 18,
+      "login": "thiago.18",
+      "senha": "$2b$10$TaNmZoiB6rDrHV.ougf4Vu/rbAzXS2HsHHST0xTNqbUB1doK79XMa",
+      "role": "default"
     },
     {
       "nome": "Vanessa Dias",
       "email": "van.dias@email.com",
       "idade": 27,
-      "id": 19
+      "id": 19,
+      "login": "vanessa.19",
+      "senha": "$2b$10$BiovuoRReVj3GoqU73BKSeLCo9zq2/m4tZ9RhjxnuySRXMNz1oL8G",
+      "role": "default"
     },
     {
       "nome": "Igor Cavalcanti",
       "email": "igor.c@email.com",
       "idade": 32,
-      "id": 20
+      "id": 20,
+      "login": "igor.20",
+      "senha": "$2b$10$crcto1uaDqYvc6UUAldOiuClXyg7sG17OCx2AEpkOlYFz.1OdtWQy",
+      "role": "default"
     },
     {
       "nome": "Yankee Maurício",
       "email": "yankinho@email.com",
       "idade": 23,
-      "id": 21
+      "id": 21,
+      "login": "yankee.21",
+      "senha": "$2b$10$zKQWDfxmxfsyTyx2Nr22CuUWZaMFqha8fk33HpWiNou1cb8l7qbTG",
+      "role": "default"
+    },
+    {
+      "nome": "Gustavo Lindo",
+      "email": "gustavo.lindo@email.com",
+      "idade": 19,
+      "id": 22,
+      "login": "gustavo.22",
+      "senha": "$2b$10$jhInMQP6vPKplFrtWQuNoePJDeWyklMCYYE.VQhC14mmZRRfcOWQi",
+      "role": "default"
     }
   ]
 }
